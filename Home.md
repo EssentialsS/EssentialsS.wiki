@@ -6,6 +6,8 @@ The Wiki is split into two categories. The first is None-Technical with the othe
 
 This is the Wiki that should be used if your a user of the plugin if that be a server owner or player on a server. 
 
+- [Commands](https://github.com/EssentialsS/Implementation/wiki/Commands-(None-Technical))
+
 # Technical Wiki
 
 This is the Wiki that should be used if you wish to go deep diving into the ins and outs of the implementation. 
