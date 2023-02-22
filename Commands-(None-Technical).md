@@ -11,3 +11,11 @@ This is a essentials plugin so as expected, there are a lot of commands. Here is
 
 - [General Unban](https://github.com/EssentialsS/Implementation/wiki/Ban-Commands-(None-Technical)#unban)
 
+## Teleport
+
+- [Accept Teleport Request](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#accept-request)
+- [Deny Teleport Request](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#deny-request)
+- [View all teleport requests](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#view-all-requests)
+- [Teleport player to me](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#request-to-teleport-a-player-to-me)
+- [Teleport me to player](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#request-to-teleport-you-to-another-player)
+
