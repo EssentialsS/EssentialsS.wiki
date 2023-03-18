@@ -19,3 +19,13 @@ This is a essentials plugin so as expected, there are a lot of commands. Here is
 - [Teleport player to me](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#request-to-teleport-a-player-to-me)
 - [Teleport me to player](https://github.com/EssentialsS/Implementation/wiki/Teleport-Commands#request-to-teleport-you-to-another-player)
 
+## Inventory
+
+- [Inventory See](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#inventory-see)
+
+- [Open Crafting Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#crafting-inventory)
+
+- [Open Furnace Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#furnace-inventory)
+
+- [Open Blast Furnace Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#blast-furnace-inventory)
+
