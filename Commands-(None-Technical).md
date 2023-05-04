@@ -22,15 +22,16 @@ This is a essentials plugin so as expected, there are a lot of commands. Here is
 ## Inventory
 
 - [Inventory See](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#inventory-see)
-
 - [Open Crafting Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#crafting-inventory)
-
 - [Open Furnace Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#furnace-inventory)
-
 - [Open Blast Furnace Inventory](https://github.com/EssentialsS/Implementation/wiki/Inventory-Commands#blast-furnace-inventory)
 
 ## Mute
 
 - [Mute](https://github.com/EssentialsS/Implementation/wiki/Mute-Commands#mute-1)
 - [Unmute](https://github.com/EssentialsS/Implementation/wiki/Mute-Commands#unmute)
+
+## Kit
+
+- [Kit](https://github.com/EssentialsS/EssentialsS/wiki/Kit-Commands)
 
