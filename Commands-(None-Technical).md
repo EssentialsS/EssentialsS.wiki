@@ -35,3 +35,10 @@ This is a essentials plugin so as expected, there are a lot of commands. Here is
 
 - [Kit](https://github.com/EssentialsS/EssentialsS/wiki/Kit-Commands)
 
+## Home
+
+- [Create](https://github.com/EssentialsS/EssentialsS/wiki/Home-Commands#create)
+- [Teleport](https://github.com/EssentialsS/EssentialsS/wiki/Home-Commands#teleport)
+- [Remove](https://github.com/EssentialsS/EssentialsS/wiki/Home-Commands#remove)
+- [list](https://github.com/EssentialsS/EssentialsS/wiki/Home-Commands#homes)
+
